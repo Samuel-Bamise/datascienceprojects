@@ -1,0 +1,158 @@
+[
+ {
+  "id": "v01",
+  "text": "The Sun never rises.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v02",
+  "text": "Not once. Not ever.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v03",
+  "text": "What rises is the horizon.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v04",
+  "text": "Every morning, the ground beneath you tips toward the Sun, because the whole Earth is turning.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v05",
+  "text": "It spins on an axis, an imaginary line from pole to pole,",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v06",
+  "text": "tilted twenty-three point four degrees, and pointing almost exactly at the North Star.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v07",
+  "text": "Seen from above the North Pole, it turns counterclockwise, from west to east.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v08",
+  "text": "One full turn takes twenty-three hours and fifty-six minutes.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v09",
+  "text": "The last four minutes of our day are the Earth catching up with the Sun, as it moves along its orbit.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v10",
+  "text": "At the equator, you are moving at about one thousand, six hundred and seventy kilometres an hour.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb",
+  "asr": "At the equator, you are moving at about 1,670 kilometres an hour."
+ },
+ {
+  "id": "v11",
+  "text": "Halfway to the pole, about eleven hundred and eighty.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v12",
+  "text": "Further north, about eight hundred and thirty-five.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v13",
+  "text": "At the pole itself, you would simply turn in place.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v14",
+  "text": "So why can't we feel it?",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v15",
+  "text": "Because the speed never changes. The ground, the air, the oceans, and you, all move together.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v16",
+  "text": "In eighteen fifty-one, Léon Foo-koh hung a pendulum in Paris.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb",
+  "asr": "In 1851, Léon Foucault hung a pendulum in Paris."
+ },
+ {
+  "id": "v17",
+  "text": "Hour by hour, its swing slowly turned, because the floor beneath it was turning.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v18",
+  "text": "The spin bends the winds, so hurricanes in the north turn counterclockwise.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v19",
+  "text": "And at night, the stars wheel around the pole.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v20",
+  "text": "And the spin is slowing. Four hundred million years ago, a day lasted about twenty-two hours.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v21",
+  "text": "So tomorrow, when the Sun comes up, remember:",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v22",
+  "text": "it's you, turning to meet it.",
+  "voice": "bf_emma",
+  "speed": 0.94,
+  "lang": "en-gb"
+ }
+]

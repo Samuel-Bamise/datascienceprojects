@@ -1,0 +1,23 @@
+The Sun Never Rises — credits for third-party material
+
+Voice
+  Kokoro-82M text-to-speech, voice "bf_emma" (hexgrad, Apache 2.0), ONNX export via kokoro-onnx model-files-v1.0 (MIT runtime).
+  Speech check: Whisper base.en (OpenAI, MIT), ONNX build from k2-fsa/sherpa-onnx (Apache 2.0).
+
+Music (original score, written for this film)
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios) — flute, clarinet, violins;
+  Versilian Community Sample Library (Versilian Studios) — glockenspiel.
+  Nylon guitar and kalimba: physically modelled / modal synthesis (no samples).
+  Sound effects: synthesised procedurally (no recordings).
+
+Map data
+  Coastlines: Natural Earth 1:50m land (public domain), via world-atlas 2.0.2 (ISC), decoded with topojson-client 3.1.0 (ISC).
+  Coastlines only, no borders. China drawn in full: Taiwan and Hainan in the same colour as the mainland, the South China Sea
+  islands and dashed line, the Diaoyu Islands and Chiwei Yu (added by hand; positions approximate at globe scale).
+
+Fonts (SIL Open Font License 1.1, Google Fonts, self-hosted in fonts/)
+  Cormorant Garamond (Christian Thalmann), Caveat (Impallari Type), IBM Plex Mono (IBM).
+
+Picture
+  Everything drawn in code (Canvas 2D). engine.js, plants.js and paper.py are adapted from the Lemo-Opuscar Watercolor Brush
+  demo code (MIT, vendor/LICENSE-lemo-opuscar-MIT.txt).

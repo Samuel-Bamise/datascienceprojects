@@ -1,0 +1,87 @@
+1
+00:00:00,650 --> 00:00:03,010
+The Sun never rises.
+
+2
+00:00:03,450 --> 00:00:05,630
+Not once. Not ever.
+
+3
+00:00:07,850 --> 00:00:10,570
+What rises is the horizon.
+
+4
+00:00:10,850 --> 00:00:16,360
+Every morning, the ground beneath you tips toward the Sun, because the whole Earth is turning.
+
+5
+00:00:19,850 --> 00:00:24,000
+It spins on an axis, an imaginary line from pole to pole,
+
+6
+00:00:24,050 --> 00:00:29,770
+tilted 23.4°, and pointing almost exactly at the North Star.
+
+7
+00:00:30,250 --> 00:00:35,140
+Seen from above the North Pole, it turns counterclockwise, from west to east.
+
+8
+00:00:36,750 --> 00:00:40,760
+One full turn takes 23 hours and 56 minutes.
+
+9
+00:00:40,850 --> 00:00:46,820
+The last 4 minutes of our day are the Earth catching up with the Sun, as it moves along its orbit.
+
+10
+00:00:47,050 --> 00:00:53,290
+At the equator, you are moving at about 1,670 km/h.
+
+11
+00:00:53,450 --> 00:00:56,800
+Halfway to the pole, about 1,180.
+
+12
+00:00:56,850 --> 00:01:00,100
+Further north, about 835.
+
+13
+00:01:00,150 --> 00:01:03,570
+At the pole itself, you would simply turn in place.
+
+14
+00:01:07,050 --> 00:01:09,290
+So why can’t we feel it?
+
+15
+00:01:09,450 --> 00:01:15,350
+Because the speed never changes. The ground, the air, the oceans, and you, all move together.
+
+16
+00:01:20,450 --> 00:01:24,800
+In 1851, Léon Foucault hung a pendulum in Paris.
+
+17
+00:01:24,850 --> 00:01:29,930
+Hour by hour, its swing slowly turned, because the floor beneath it was turning.
+
+18
+00:01:30,350 --> 00:01:35,400
+The spin bends the winds, so hurricanes in the north turn counterclockwise.
+
+19
+00:01:37,050 --> 00:01:40,140
+And at night, the stars wheel around the pole.
+
+20
+00:01:43,650 --> 00:01:49,620
+And the spin is slowing. 400 million years ago, a day lasted about 22 hours.
+
+21
+00:01:53,250 --> 00:01:56,200
+So tomorrow, when the Sun comes up, remember:
+
+22
+00:01:56,250 --> 00:01:58,780
+it’s you, turning to meet it.
