@@ -1,0 +1,200 @@
+[
+ {
+  "id": "v01",
+  "text": "Russia has eleven time zones.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v02",
+  "text": "China, wide enough for five, uses just one.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v03",
+  "text": "And one country has even more than Russia. Guess who. The answer's at the end.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v04",
+  "text": "Until the eighteen hundreds, every town kept its own time.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v05",
+  "text": "Noon was whenever the sun stood highest.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v06",
+  "text": "So Bristol ran ten minutes behind London.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v07",
+  "text": "Fine, for horses. But a mess for trains.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v08",
+  "text": "In eighteen forty, a British railway set every station to London time.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v09",
+  "text": "Then in eighteen eighty-four, twenty-five nations met in Washington, and picked Greenwich as zero degrees: the prime meridian.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v10",
+  "text": "Today, the world runs on U T C: Coordinated Universal Time.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v11",
+  "text": "Rule one. The Earth turns three hundred and sixty degrees a day, so every fifteen degrees is one hour.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v12",
+  "text": "Rule two. Clocks run from U T C minus twelve, to plus fourteen.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v13",
+  "text": "Rule three. The lines aren't nature's. Each country draws its own.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v14",
+  "text": "Some even choose half hours. India is plus five thirty. Nepal, plus five forty-five.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v15",
+  "text": "Russia stretches across a hundred and seventy degrees, nearly half the planet.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb",
+  "asr": "Russia stretches across 170 degrees, nearly half the planet."
+ },
+ {
+  "id": "v16",
+  "text": "So it splits the day into eleven zones, from U T C plus two, to plus twelve.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v17",
+  "text": "Quick quiz. It's nine A M in Moscow. What time is it in Vladivostok?",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v18",
+  "text": "Four P M. Seven hours apart, in one country.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v19",
+  "text": "Australia spans about forty degrees. Three zones, and one is half an hour off.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v20",
+  "text": "In summer, some states add daylight saving, and it has five.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v21",
+  "text": "Now China. Sixty-two degrees wide. Enough for five zones.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v22",
+  "text": "But since nineteen forty-nine, the whole country runs on one: Beijing time.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v23",
+  "text": "In the far west, the sun peaks around three in the afternoon.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v24",
+  "text": "India does the same. One zone, set in the middle, at plus five thirty.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v25",
+  "text": "So width decides how far apart the sunrises are.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb",
+  "asr": "So width decides how far apart the sun rises are."
+ },
+ {
+  "id": "v26",
+  "text": "Governments decide how many clocks.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v27",
+  "text": "So who has the most? France. Twelve zones, thanks to islands all around the world.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v28",
+  "text": "What's your U T C? Tell me in the comments.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ }
+]
