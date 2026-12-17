@@ -1,0 +1,107 @@
+1
+00:00:00,350 --> 00:00:03,200
+Your keyboard is over 150 years old.
+
+2
+00:00:03,250 --> 00:00:05,800
+And it was never designed for your fingers.
+
+3
+00:00:05,850 --> 00:00:11,131
+There’s a 10-letter word you can type using only the top row. Guess it before the end.
+
+4
+00:00:11,350 --> 00:00:15,700
+In 1868, Christopher Latham Sholes patented a typewriter.
+
+5
+00:00:15,750 --> 00:00:19,000
+Its keys were in alphabetical order, like a piano.
+
+6
+00:00:19,050 --> 00:00:22,600
+Press a key, and a metal arm swings up and strikes the paper.
+
+7
+00:00:22,650 --> 00:00:27,234
+Type two neighbouring letters too fast, and their arms collide and jam.
+
+8
+00:00:27,450 --> 00:00:30,900
+So the letters were shuffled, pulling common pairs apart.
+
+9
+00:00:30,950 --> 00:00:36,300
+That’s the popular story. Some historians say telegraph operators shaped the layout too.
+
+10
+00:00:36,350 --> 00:00:40,889
+By 1878, it looked almost like the keyboard you’re using now.
+
+11
+00:00:41,150 --> 00:00:46,900
+In 1893, five big typewriter makers merged, and QWERTY became the standard.
+
+12
+00:00:46,950 --> 00:00:50,300
+Schools taught it. Offices bought it. Everyone learned it.
+
+13
+00:00:50,350 --> 00:00:55,400
+Economists call this lock-in. Once everyone uses it, switching costs too much.
+
+14
+00:00:55,450 --> 00:00:58,710
+Quick quiz. Why do F and J have little bumps?
+
+15
+00:01:01,950 --> 00:01:05,199
+So your index fingers find home, without looking.
+
+16
+00:01:05,550 --> 00:01:11,200
+In 1936, August Dvorak patented a rival, with every vowel on the home row.
+
+17
+00:01:11,250 --> 00:01:15,100
+Was it faster? Studies still disagree. And it never caught on.
+
+18
+00:01:15,150 --> 00:01:20,412
+Meanwhile on QWERTY, a word like “stewardesses” is typed with the left hand alone.
+
+19
+00:01:20,750 --> 00:01:25,800
+And not everyone types QWERTY. France and Belgium use AZERTY.
+
+20
+00:01:25,850 --> 00:01:31,721
+Germany uses QWERTZ, because Z is far more common in German than Y.
+
+21
+00:01:31,950 --> 00:01:35,700
+Today, nothing can jam. Your phone has no metal arms.
+
+22
+00:01:35,750 --> 00:01:40,133
+Yet most of us still tap a layout made for a 19th-century machine.
+
+23
+00:01:40,950 --> 00:01:44,478
+Not the perfect design. Just the one that won first.
+
+24
+00:01:44,750 --> 00:01:47,601
+So, the 10-letter word on the top row?
+
+25
+00:01:50,250 --> 00:01:51,700
+TYPEWRITER.
+
+26
+00:01:51,750 --> 00:01:56,100
+Legend says salesmen used it to show off. Nobody’s proven it.
+
+27
+00:01:56,150 --> 00:02:01,272
+Now look down. What are the first 6 letters on your keyboard? Tell me in the comments.

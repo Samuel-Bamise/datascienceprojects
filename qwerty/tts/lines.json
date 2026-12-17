@@ -1,0 +1,197 @@
+[
+ {
+  "id": "v01",
+  "text": "Your keyboard is over a hundred and fifty years old.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb",
+  "asr": "Your keyboard is over 150 years old."
+ },
+ {
+  "id": "v02",
+  "text": "And it was never designed for your fingers.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v03",
+  "text": "There's a ten-letter word you can type using only the top row. Guess it before the end.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v04",
+  "text": "In eighteen sixty-eight, Christopher Latham Sholes patented a typewriter.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb",
+  "asr": "In 1868, Christopher Latham Scholes patented a typewriter."
+ },
+ {
+  "id": "v05",
+  "text": "Its keys were in alphabetical order, like a piano.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v06",
+  "text": "Press a key, and a metal arm swings up and strikes the paper.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v07",
+  "text": "Type two neighbouring letters too fast, and their arms collide and jam.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb",
+  "asr": "Type 2 neighboring letters too fast, and their arms collide and jam."
+ },
+ {
+  "id": "v08",
+  "text": "So the letters were shuffled, pulling common pairs apart.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v09",
+  "text": "That's the popular story. Some historians say telegraph operators shaped the layout too.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v10",
+  "text": "By eighteen seventy-eight, it looked almost like the keyboard you're using now.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v11",
+  "text": "In eighteen ninety-three, five big typewriter makers merged, and QWERTY became the standard.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v12",
+  "text": "Schools taught it. Offices bought it. Everyone learned it.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v13",
+  "text": "Economists call this lock-in. Once everyone uses it, switching costs too much.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v14",
+  "text": "Quick quiz. Why do F and J have little bumps?",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v15",
+  "text": "So your index fingers find home, without looking.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v16",
+  "text": "In nineteen thirty-six, August Duh-vorak patented a rival, with every vowel on the home row.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb",
+  "asr": "In 1936, August Dovorak patented a rival with every vowel on the home row."
+ },
+ {
+  "id": "v17",
+  "text": "Was it faster? Studies still disagree. And it never caught on.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v18",
+  "text": "Meanwhile on QWERTY, a word like stewardesses is typed with the left hand alone.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v19",
+  "text": "And not everyone types QWERTY. France and Belgium use A Z E R T Y.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v20",
+  "text": "Germany uses Q W E R T Z, because Z is far more common in German than Y.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v21",
+  "text": "Today, nothing can jam. Your phone has no metal arms.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v22",
+  "text": "Yet most of us still tap a layout made for a nineteenth-century machine.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb",
+  "asr": "Yet most of us still tap a layout made for a 19th century machine."
+ },
+ {
+  "id": "v23",
+  "text": "Not the perfect design. Just the one that won first.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v24",
+  "text": "So, the ten-letter word on the top row?",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v25",
+  "text": "Typewriter.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v26",
+  "text": "Legend says salesmen used it to show off. Nobody's proven it.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb",
+  "asr": "Legend says Salesman used it to show off, nobody's proven it."
+ },
+ {
+  "id": "v27",
+  "text": "Now look down. What are the first six letters on your keyboard? Tell me in the comments.",
+  "voice": "bf_emma",
+  "speed": 1.05,
+  "lang": "en-gb"
+ }
+]
