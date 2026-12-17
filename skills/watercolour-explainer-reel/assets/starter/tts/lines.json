@@ -1,0 +1,3 @@
+[
+ {"id": "v01", "text": "<spoken text: write numbers as words, respell names the voice gets wrong>", "voice": "bf_emma", "speed": 1.05, "lang": "en-gb", "asr": "<what Whisper should hear, e.g. digits>"}
+]
