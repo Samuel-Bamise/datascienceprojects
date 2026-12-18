@@ -1,0 +1,20 @@
+Why Are There 60 Minutes in an Hour? — credits for third-party material
+
+Voice
+  Kokoro-82M text-to-speech, voice "bf_emma" (hexgrad, Apache 2.0), ONNX export via kokoro-onnx model-files-v1.0 (MIT runtime).
+  Speech check: Whisper base.en (OpenAI, MIT), ONNX build from k2-fsa/sherpa-onnx (Apache 2.0).
+
+Music (original score, written for this film)
+  Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios) — flute, clarinet, violins, pizzicato violins;
+  Versilian Community Sample Library (Versilian Studios) — glockenspiel, woodblock.
+  Nylon guitar and kalimba: physically modelled / modal synthesis (no samples).
+  Sound effects (clock ticks, reed-on-clay taps, pendulum, stamps, brush, paper, room tone): synthesised procedurally.
+
+Fonts (SIL Open Font License 1.1, Google Fonts, self-hosted in fonts/)
+  Cormorant Garamond (Christian Thalmann), Caveat (Impallari Type), IBM Plex Mono (IBM),
+  Playfair Display (Claus Eggers Sørensen; digits 0–9 only, for lining figures).
+
+Picture
+  Everything drawn in code (Canvas 2D). No brand names, logos or real product designs: clocks, tablet and compass are generic; cuneiform marks are drawn shapes.
+  engine.js, paper.py and parts of helpers.js are adapted from the Lemo-Opuscar Watercolor Brush demo code
+  (MIT, vendor/LICENSE-lemo-opuscar-MIT.txt).

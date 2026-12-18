@@ -1,0 +1,135 @@
+1
+00:00:00,350 --> 00:00:03,240
+Every hour of your life is split into 60 minutes.
+
+2
+00:00:03,290 --> 00:00:05,810
+Not 100. Not 10. 60. Why?
+
+3
+00:00:05,860 --> 00:00:07,540
+Thank the Babylonians.
+
+4
+00:00:07,590 --> 00:00:13,263
+And there’s a 3-digit number on every compass that comes from them too. Guess it before the end.
+
+5
+00:00:13,510 --> 00:00:18,270
+Over 4,000 years ago, in Mesopotamia, the Sumerians counted in 60s.
+
+6
+00:00:18,320 --> 00:00:21,580
+The Babylonians inherited it, and wrote it in wet clay.
+
+7
+00:00:21,630 --> 00:00:24,510
+Just two marks: a wedge for 1, and a corner for 10.
+
+8
+00:00:24,560 --> 00:00:29,610
+59 was the biggest digit. Then you started a new column, like we do after 9.
+
+9
+00:00:29,660 --> 00:00:32,150
+So why 60? Nobody knows for sure.
+
+10
+00:00:32,200 --> 00:00:39,740
+One theory: your thumb counts the 12 finger bones on one hand, and the other hand keeps track of each dozen. 5 dozen makes 60.
+
+11
+00:00:39,790 --> 00:00:43,100
+But the best reason is simple: 60 splits beautifully.
+
+12
+00:00:43,150 --> 00:00:46,700
+Into halves, thirds, quarters, fifths, sixths, tenths, twelfths…
+
+13
+00:00:46,750 --> 00:00:52,020
+Now try splitting 100 into thirds: 33.333… forever.
+
+14
+00:00:52,070 --> 00:00:55,858
+Quick quiz. How many whole numbers divide 60 exactly?
+
+15
+00:00:59,100 --> 00:01:01,743
+12. 100 has only 9.
+
+16
+00:01:02,000 --> 00:01:04,380
+But the 24 hours came from Egypt.
+
+17
+00:01:04,430 --> 00:01:09,220
+Egyptians split the night into 12 parts, using stars that rose one after another.
+
+18
+00:01:09,270 --> 00:01:13,630
+And the daylight into 12, with sundials. 12 plus 12: 24.
+
+19
+00:01:13,680 --> 00:01:19,439
+But those hours stretched and shrank with the seasons. A summer hour was longer than a winter one.
+
+20
+00:01:19,690 --> 00:01:25,000
+In the 2nd century BC, the Greek astronomer Hipparchus proposed 24 equal hours.
+
+21
+00:01:25,050 --> 00:01:28,460
+And Greek astronomers did their maths in Babylonian 60s.
+
+22
+00:01:28,510 --> 00:01:33,560
+Ptolemy split each degree into 60 small parts, then each of those into 60 again.
+
+23
+00:01:33,610 --> 00:01:39,573
+In Latin, the first small parts became our minutes. The second small parts became our seconds.
+
+24
+00:01:39,820 --> 00:01:43,200
+But early clocks couldn’t measure minutes. They had just one hand.
+
+25
+00:01:43,250 --> 00:01:49,365
+Then in 1656, the pendulum clock made minutes reliable, and the minute hand spread.
+
+26
+00:01:49,610 --> 00:01:53,640
+In 1793, revolutionary France tried decimal time.
+
+27
+00:01:53,690 --> 00:01:57,540
+10 hours a day. 100 minutes an hour. 100 seconds a minute.
+
+28
+00:01:57,590 --> 00:02:00,152
+It lasted less than two years.
+
+29
+00:02:00,400 --> 00:02:04,781
+So every time you check the time, you’re counting the Babylonian way.
+
+30
+00:02:05,530 --> 00:02:09,472
+4,000 years later, we still tell time in 60s.
+
+31
+00:02:09,720 --> 00:02:12,878
+So, the 3-digit number on every compass?
+
+32
+00:02:15,330 --> 00:02:17,050
+360.
+
+33
+00:02:17,100 --> 00:02:23,690
+The degrees in a circle: six 60s, and close to the days in a year. Historians still debate which came first.
+
+34
+00:02:23,740 --> 00:02:28,452
+Your turn. If you could choose: 60 minutes or 100? Tell me in the comments.
